@@ -1,0 +1,61 @@
+supplier_id,supplier_name,category,country,onboarding_date,tier
+SUP001,"Rodriguez, Figueroa and Sanchez",Office Supplies,Mexico,2021-04-18,Preferred
+SUP002,Rhodes PLC,Raw Materials,Unknown,2021-01-12,Preferred
+SUP003,Johnson-Davis,Packaging,Germany,2021-10-05,Preferred
+SUP004,"Johnson, Gonzalez and Santos",Packaging,Mexico,2023-04-29,Strategic
+SUP005,Cole LLC,Office Supplies,Canada,2024-08-24,Transactional
+SUP006,Blake and Sons,Raw Materials,South Korea,2024-02-02,Strategic
+SUP007,Ramirez-Lewis,MRO,USA,2024-06-01,Preferred
+SUP008,Davis Inc,Raw Materials,Mexico,2022-05-24,Transactional
+SUP009,MUNOZ-ROMAN  ,Packaging,Germany,2024-03-31,Transactional
+SUP010,"Martinez, Nielsen and Miller",Logistics,South Korea,2022-01-24,Transactional
+SUP011,"Montgomery, Hensley and Ray",Raw Materials,Canada,2024-02-14,Transactional
+SUP012,Stanley LLC,Packaging,Canada,2025-07-11,Transactional
+SUP013,Delacruz Group,MRO,Germany,2021-12-27,Transactional
+SUP014,"Flowers, Martin and Kelly",MRO,South Korea,2023-12-13,Transactional
+SUP015,"Zuniga, Wong and Lynch",Electronics,USA,2021-06-15,Transactional
+SUP016,"Sanchez, Ford and Nelson",Packaging,Poland,2025-03-23,Strategic
+SUP017,"Hawkins, Cohen and Cameron",Electronics,India,2024-06-23,Transactional
+SUP018,Underwood LLC,Packaging,Germany,2022-08-09,Preferred
+SUP019,Clark PLC,Electronics,Mexico,2024-12-24,Transactional
+SUP020,Lewis-Porter,Raw Materials,Unknown,2025-01-08,Transactional
+SUP021,"Ellis, Baker and Wright",Raw Materials,Vietnam,2023-05-29,Preferred
+SUP022,Burgess-Patterson,Electronics,South Korea,2023-07-08,Strategic
+SUP023,Robinson-Bright,Electronics,USA,2023-02-23,Transactional
+SUP024,Campos Inc,Office Supplies,Brazil,2021-05-13,Transactional
+SUP025,Conner Group,Logistics,Mexico,2023-08-01,Transactional
+SUP026,James-Ferrell,MRO,Mexico,2023-03-31,Transactional
+SUP027,"Valencia, Smith and Le",Logistics,India,2024-01-03,Preferred
+SUP028,"Potter, Mack and Peterson",Office Supplies,South Korea,2022-01-24,Strategic
+SUP029,Chavez Ltd,Electronics,South Korea,2024-12-23,Preferred
+SUP030,Stanton-Gill,Packaging,Mexico,2023-02-20,Transactional
+SUP031,Harrell LLC,Raw Materials,Germany,2024-10-21,Preferred
+SUP032,"Lynch, Hernandez and Farmer",Electronics,Unknown,2023-04-18,Preferred
+SUP033,"Sellers, George and Burns",Packaging,Mexico,2021-02-27,Transactional
+SUP034,Koch-Decker,MRO,India,2022-02-19,Transactional
+SUP035,Allen PLC,MRO,Vietnam,2025-05-02,Transactional
+SUP036,Dennis Inc,Packaging,Vietnam,2025-06-27,Strategic
+SUP037,"Cannon, Anderson and Alvarez",Electronics,Germany,2023-05-07,Preferred
+SUP038,Rose-Obrien,Office Supplies,India,2025-06-02,Strategic
+SUP039,"Campos, Vaughn and Marquez",Office Supplies,Mexico,2022-08-05,Transactional
+SUP040,"Santos, Kim and Holmes",Logistics,China,2021-03-15,Transactional
+SUP041,Brown Inc,Logistics,Germany,2023-07-17,Preferred
+SUP042,Chapman Inc,Packaging,Brazil,2020-12-14,Transactional
+SUP043,"Brown, Jones and Johnson",MRO,India,2022-04-02,Strategic
+SUP044,"Young, Caldwell and Lewis",Office Supplies,Canada,2021-04-05,Transactional
+SUP045,"Johnston, Sanchez and Kennedy",Packaging,Vietnam,2022-08-20,Transactional
+SUP046,Davis Group,Raw Materials,Germany,2022-05-15,Strategic
+SUP047,Owens-Daniel,Raw Materials,Vietnam,2023-12-19,Preferred
+SUP048,"Garcia, Powell and Morgan",MRO,India,2024-11-27,Transactional
+SUP049,Lee PLC,Raw Materials,Germany,2022-11-04,Preferred
+SUP050,White-Ford,Logistics,Vietnam,2024-12-20,Transactional
+SUP051,Ramos PLC,Packaging,Brazil,2021-02-01,Transactional
+SUP052,"Kidd, Huff and Novak",MRO,Brazil,2025-03-25,Transactional
+SUP053,Martin Group,Packaging,India,2023-01-02,Transactional
+SUP054,Barrera-Martin,Packaging,Germany,2020-08-10,Transactional
+SUP055,Baker-Bowers,Office Supplies,Canada,2022-11-15,Preferred
+SUP056,Horton-Cross,Logistics,India,2024-07-07,Transactional
+SUP057,"Higgins, Moore and Phillips",Office Supplies,South Korea,2025-06-10,Transactional
+SUP058,"Fitzgerald, Brown and Edwards",MRO,South Korea,2020-11-06,Transactional
+SUP059,Shaw-Farrell,MRO,Vietnam,2021-05-21,Transactional
+SUP060,"Miller, Lopez and Larson",Packaging,Unknown,2023-12-22,Transactional

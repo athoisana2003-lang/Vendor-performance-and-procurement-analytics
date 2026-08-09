@@ -1,0 +1,56 @@
+supplier_id,supplier_name,category,country,onboarding_date,tier,total_orders,total_spend,avg_unit_price,orders_delivered,on_time_pct,avg_days_late,defect_rate_pct,cost_competitiveness_idx,composite_score
+SUP033,"Sellers, George and Burns",Packaging,Mexico,2021-02-27,Transactional,32,325756.52,11.07,31,93.5,-0.3,4.32,89.2,87.1
+SUP014,"Flowers, Martin and Kelly",MRO,South Korea,2023-12-13,Transactional,24,2510254.64,93.41291666666666,23,95.7,0.3,3.23,64.0,83.6
+SUP035,Allen PLC,MRO,Vietnam,2025-05-02,Transactional,15,866741.9600000001,63.52066666666667,15,73.3,2.1,2.61,94.2,83.3
+SUP048,"Garcia, Powell and Morgan",MRO,India,2024-11-27,Transactional,9,726507.84,90.34777777777778,8,87.5,2.0,2.14,66.2,82.8
+SUP026,James-Ferrell,MRO,Mexico,2023-03-31,Transactional,74,6417862.11,99.10824324324324,68,89.7,-0.3,4.33,60.4,78.4
+SUP006,Blake and Sons,Raw Materials,South Korea,2024-02-02,Strategic,46,2107572.88,43.44739130434783,44,75.0,2.8,5.61,90.9,77.9
+SUP060,"Miller, Lopez and Larson",Packaging,Unknown,2023-12-22,Transactional,77,16606384.44,201.13779220779224,73,98.6,-1.0,0.66,4.9,74.5
+SUP040,"Santos, Kim and Holmes",Logistics,China,2021-03-15,Transactional,164,16169685.7,94.63310975609755,157,48.4,6.3,1.36,89.0,74.2
+SUP038,Rose-Obrien,Office Supplies,India,2025-06-02,Strategic,43,10393875.24,290.4672093023256,39,92.3,0.0,3.28,29.9,73.7
+SUP049,Lee PLC,Raw Materials,Germany,2022-11-04,Preferred,24,8735597.85,410.2208333333333,21,95.2,-0.5,1.08,9.6,73.6
+SUP001,"Rodriguez, Figueroa and Sanchez",Office Supplies,Mexico,2021-04-18,Preferred,75,7278995.26,96.21373333333332,72,62.5,5.0,5.37,90.2,73.2
+SUP052,"Kidd, Huff and Novak",MRO,Brazil,2025-03-25,Transactional,18,7710865.779999999,451.4694444444444,18,88.9,0.7,1.03,13.3,72.1
+SUP027,"Valencia, Smith and Le",Logistics,India,2024-01-03,Preferred,186,73536378.81,379.540376344086,176,96.6,-0.7,4.68,22.2,71.0
+SUP041,Brown Inc,Logistics,Germany,2023-07-17,Preferred,91,48083634.86,516.7319780219781,83,97.6,-0.6,5.59,16.3,68.3
+SUP002,Rhodes PLC,Raw Materials,Unknown,2021-01-12,Preferred,93,35243767.25,336.5966666666667,91,91.2,0.4,3.52,11.7,68.2
+SUP012,Stanley LLC,Packaging,Canada,2025-07-11,Transactional,28,4351424.82,142.54357142857145,27,96.3,0.2,4.5,6.9,67.4
+SUP034,Koch-Decker,MRO,India,2022-02-19,Transactional,40,9169881.06,218.85125,37,78.4,2.5,3.6,27.3,66.9
+SUP009,MUNOZ-ROMAN  ,Packaging,Germany,2024-03-31,Transactional,13,6348727.69,442.59230769230766,13,92.3,-0.4,3.66,2.2,66.1
+SUP050,White-Ford,Logistics,Vietnam,2024-12-20,Transactional,114,29942446.05,245.17122807017543,112,72.3,2.7,3.92,34.4,65.7
+SUP047,Owens-Daniel,Raw Materials,Vietnam,2023-12-19,Preferred,58,9565575.22,171.8168965517241,56,80.4,2.0,4.13,23.0,65.7
+SUP005,Cole LLC,Office Supplies,Canada,2024-08-24,Transactional,137,39098478.99,270.6465693430657,129,65.9,4.1,2.58,32.1,64.9
+SUP004,"Johnson, Gonzalez and Santos",Packaging,Mexico,2023-04-29,Strategic,5,2495513.2,407.462,5,80.0,1.2,1.57,2.4,64.9
+SUP003,Johnson-Davis,Packaging,Germany,2021-10-05,Preferred,5,1072065.41,230.326,5,80.0,0.0,1.81,4.3,64.9
+SUP039,"Campos, Vaughn and Marquez",Office Supplies,Mexico,2022-08-05,Transactional,61,17455738.88,293.30639344262295,56,75.0,2.2,4.32,29.6,64.8
+SUP015,"Zuniga, Wong and Lynch",Electronics,USA,2021-06-15,Transactional,68,10943346.53,161.2789705882353,66,83.3,1.3,3.34,9.3,64.8
+SUP059,Shaw-Farrell,MRO,Vietnam,2021-05-21,Transactional,144,32663983.58,228.8525,131,83.2,1.0,6.76,26.1,63.0
+SUP036,Dennis Inc,Packaging,Vietnam,2025-06-27,Strategic,10,4140844.69,489.956,10,90.0,-0.1,4.86,2.0,63.0
+SUP037,"Cannon, Anderson and Alvarez",Electronics,Germany,2023-05-07,Preferred,27,13035738.45,420.48851851851856,27,74.1,3.3,1.9,3.6,62.2
+SUP013,Delacruz Group,MRO,Germany,2021-12-27,Transactional,4,1062128.42,303.3075,4,100.0,-1.5,10.27,19.7,62.0
+SUP056,Horton-Cross,Logistics,India,2024-07-07,Transactional,137,20812689.11,148.9514598540146,131,45.0,7.2,3.12,56.6,61.7
+SUP016,"Sanchez, Ford and Nelson",Packaging,Poland,2025-03-23,Strategic,41,18319016.15,390.3719512195122,38,92.1,0.3,6.64,2.5,60.8
+SUP043,"Brown, Jones and Johnson",MRO,India,2022-04-02,Strategic,42,3143704.07,71.00285714285714,42,66.7,4.4,13.08,84.3,59.9
+SUP044,"Young, Caldwell and Lewis",Office Supplies,Canada,2021-04-05,Transactional,71,28365940.19,376.1252112676056,66,54.5,5.9,1.54,23.1,59.9
+SUP025,Conner Group,Logistics,Mexico,2023-08-01,Transactional,108,18688344.34,168.65342592592592,99,93.9,-0.5,14.43,50.0,59.8
+SUP058,"Fitzgerald, Brown and Edwards",MRO,South Korea,2020-11-06,Transactional,57,18943890.82,324.17894736842106,54,79.6,1.8,6.74,18.5,59.7
+SUP029,Chavez Ltd,Electronics,South Korea,2024-12-23,Preferred,26,8383441.48,296.6192307692308,24,75.0,1.8,3.9,5.1,59.4
+SUP030,Stanton-Gill,Packaging,Mexico,2023-02-20,Transactional,13,7759630.21,487.4223076923077,12,66.7,4.4,1.86,2.0,58.9
+SUP010,"Martinez, Nielsen and Miller",Logistics,South Korea,2022-01-24,Transactional,141,34174963.61,223.97,132,85.6,0.5,11.53,37.6,58.5
+SUP051,Ramos PLC,Packaging,Brazil,2021-02-01,Transactional,69,15476256.02,212.52855072463768,66,98.5,-0.6,9.85,4.6,58.3
+SUP021,"Ellis, Baker and Wright",Raw Materials,Vietnam,2023-05-29,Preferred,84,51119752.39,519.1313095238095,82,86.6,0.7,7.74,7.6,58.0
+SUP031,Harrell LLC,Raw Materials,Germany,2024-10-21,Preferred,26,10699069.18,412.8346153846154,24,62.5,2.8,3.35,9.6,56.5
+SUP017,"Hawkins, Cohen and Cameron",Electronics,India,2024-06-23,Transactional,27,3379891.11,123.77444444444444,26,69.2,5.5,5.49,12.2,56.1
+SUP055,Baker-Bowers,Office Supplies,Canada,2022-11-15,Preferred,38,19202010.62,467.905,37,67.6,2.6,6.1,18.6,56.0
+SUP057,"Higgins, Moore and Phillips",Office Supplies,South Korea,2025-06-10,Transactional,98,40341264.86,381.7288775510204,96,41.7,7.5,0.92,22.7,55.7
+SUP054,Barrera-Martin,Packaging,Germany,2020-08-10,Transactional,65,9375070.86,149.61323076923077,63,87.3,0.8,9.05,6.6,55.7
+SUP032,"Lynch, Hernandez and Farmer",Electronics,Unknown,2023-04-18,Preferred,13,6337818.42,475.1138461538461,12,75.0,1.7,6.15,3.2,55.0
+SUP024,Campos Inc,Office Supplies,Brazil,2021-05-13,Transactional,42,15178150.55,335.692380952381,41,34.1,7.3,0.74,25.9,53.8
+SUP019,Clark PLC,Electronics,Mexico,2024-12-24,Transactional,65,1245618.33,17.096,62,79.0,2.1,20.84,88.0,53.6
+SUP045,"Johnston, Sanchez and Kennedy",Packaging,Vietnam,2022-08-20,Transactional,20,1672460.28,132.1905,19,47.4,8.1,1.38,7.5,53.4
+SUP020,Lewis-Porter,Raw Materials,Unknown,2025-01-08,Transactional,3,2004328.44,426.8233333333333,3,66.7,0.3,9.48,9.3,47.4
+SUP008,Davis Inc,Raw Materials,Mexico,2022-05-24,Transactional,56,15781621.0,264.4407142857143,49,79.6,2.2,14.96,14.9,44.4
+SUP028,"Potter, Mack and Peterson",Office Supplies,South Korea,2022-01-24,Strategic,135,29204994.35,209.0805185185185,121,59.5,5.2,15.96,41.5,41.2
+SUP011,"Montgomery, Hensley and Ray",Raw Materials,Canada,2024-02-14,Transactional,88,43959999.82,483.97920454545454,84,32.1,8.5,6.19,8.2,39.1
+SUP007,Ramirez-Lewis,MRO,USA,2024-06-01,Preferred,44,14656706.44,356.4852272727273,42,50.0,6.4,11.63,16.8,38.8
+SUP022,Burgess-Patterson,Electronics,South Korea,2023-07-08,Strategic,6,2049556.55,406.1516666666666,6,16.7,7.8,5.48,3.7,33.0
